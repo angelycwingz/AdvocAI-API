@@ -2,8 +2,10 @@
 
 **AdvocAI** is a full-stack, zero-retention legal intelligence web application that analyzes `.pdf` and `.txt` contracts in real time. Powered by **FastAPI** and **Google Gemini 3.6 Flash**, it extracts key clauses, flags one-sided or high-risk terms (tailored for Indian contract law), and generates plain-English negotiation checklists in seconds.
 
-🔗 **Live Demo:** [Add your Vercel URL here]  
-⚙️ **API Docs (Swagger):** [Add your Render URL + `/docs` here]
+🔗 **Live App:** [advocai-webui-lsmz.vercel.app](https://advocai-webui-lsmz.vercel.app)  
+⚙️ **Live API & Swagger Docs:** [https://onrender.com](https://onrender.com)
+
+> **Note:** The backend runs on Render's free tier and spins down after 15 minutes of inactivity. If the first request takes ~30–50 seconds, the server is simply waking up—subsequent analyses complete in seconds.
 
 ---
 

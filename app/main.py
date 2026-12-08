@@ -11,7 +11,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Restrict to your frontend domain once deployed
+    allow_origins=["https://advocai-webui-lsmz.vercel.app", "http://localhost:3000"],  # Restrict to your frontend domain once deployed
     allow_methods=["*"],
     allow_headers=["*"],
 )
